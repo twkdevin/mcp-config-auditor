@@ -1,0 +1,1 @@
+{"mcpServers":{"example-pinned-server":{"args":["example-mcp-server@1.2.3"],"command":"npx","env":{"EXAMPLE_API_KEY":"${EXAMPLE_API_KEY}"}}}}
