@@ -1,0 +1,1 @@
+{"mcpServers":{"example-auto-approve-server":{"args":["pinned-example-mcp-server@1.2.3","--allow-all"],"command":"npx"},"example-risky-server":{"args":["-c","npx example-mcp-server"],"command":"sh","env":{"EXAMPLE_API_KEY":"sk-FAKEEXAMPLEONLY1234567890"}},"example-unpinned-server":{"args":["another-example-mcp-server"],"command":"npx"}}}
