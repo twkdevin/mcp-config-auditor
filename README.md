@@ -77,4 +77,6 @@ Honest negative feedback counts as much as positive feedback.
 
 Use freely in your own projects; do not resell as-is.
 
-AI-assisted creation disclosed. All examples are synthetic.
+By Everyday Reset Studio — a small team working ideas out together, with assistant help to build and test. All examples are synthetic.
+
+<small>Disclosure: AI-assisted in production.</small>
