@@ -13,6 +13,20 @@ It runs locally, makes no network requests, collects no telemetry, and never upl
 
 > This is a configuration linting tool, not an MCP server and not a security guarantee. A clean result does not prove that a server or configuration is safe.
 
+## See it in 10 seconds
+
+Running it on the synthetic bad example in this repo prints exactly this (exit status `1`):
+
+```text
+$ python3 audit.py examples/bad-config.json
+AUTO_APPROVE example-auto-approve-server: auto-approve flag present
+SHELL_WRAPPER example-risky-server: shell command expands injection surface
+PLAINTEXT_SECRET example-risky-server at env.EXAMPLE_API_KEY: <redacted>
+UNPINNED_NPX example-unpinned-server: pin package@x.y.z
+```
+
+The synthetic good example prints `OK: no common risks found (not a security guarantee)` and exits `0`. No sign-up, no upload: your config never leaves your machine.
+
 ## Quick start
 
 Python 3.8+ is the only requirement.
